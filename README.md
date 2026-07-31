@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/42e37a81-6d72-4970-9da7-82d518ed6837
+
 # 📡 UHF Wireless Microphone System — 865.85 MHz
 
 > A self-built wireless audio link — mic → UHF transmitter → custom receiver with OLED frequency readout — packed into a repurposed enclosure and field-tested to 250 metres.
@@ -29,16 +33,18 @@ channel display and a telescopic antenna for extended pickup.
 ## 📸 Gallery
 
 **Receiver internals** — UHF RF module, MCU, and antenna coil packed into the enclosure:
+<img width="260" height="541" alt="image" src="https://github.com/user-attachments/assets/9ca5c0e1-32ba-45b6-985d-4f0270fbfc5b" />
 
-![Internals](docs/images/internals.jpg)
 
 **Transmitter front panel** — speaker, status LED, and volume/tuning control:
+<img width="443" height="628" alt="image" src="https://github.com/user-attachments/assets/d58c2bfb-48e7-4b8e-8bcc-6d76eaee381b" />
 
-![Front panel](docs/images/front-panel.jpg)
+<img width="265" height="440" alt="image" src="https://github.com/user-attachments/assets/05440f0e-970a-422e-903e-2cd14eedeeab" />
 
 **Receiver in hand** — OLED live readout showing `UHF · CH · 865.85`:
 
-![Receiver OLED](docs/images/receiver-oled.jpg)
+![Uploading image.png…]()
+
 
 ---
 
