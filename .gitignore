@@ -1,0 +1,10 @@
+# Build & compiled binaries
+*.o
+*.out
+*.hex
+*.bin
+build/
+
+# OS & IDE junk
+.DS_Store
+.vscode/
