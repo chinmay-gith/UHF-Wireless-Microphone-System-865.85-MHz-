@@ -1,93 +1,74 @@
+# 📡 UHF Wireless Microphone System (865.85 MHz)
 
+> A custom-built, long-range wireless audio link featuring an electret microphone front end, UHF transmitter, real-time OLED channel readout, and a custom receiver with a telescopic antenna.
+
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+![Band](https://img.shields.io/badge/Frequency-865.85%20MHz-blue?style=flat-square)
+![Range](https://img.shields.io/badge/Range-100--250m-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+
+---
+
+## 📽️ Video Demo
 
 https://github.com/user-attachments/assets/42e37a81-6d72-4970-9da7-82d518ed6837
-
-# 📡 UHF Wireless Microphone System — 865.85 MHz
-
-> A self-built wireless audio link — mic → UHF transmitter → custom receiver with OLED frequency readout — packed into a repurposed enclosure and field-tested to 250 metres.
-
-![Status](https://img.shields.io/badge/status-active-brightgreen)
-![Band](https://img.shields.io/badge/frequency-865.85%20MHz-blue)
-![Range](https://img.shields.io/badge/range-100--250m-orange)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ---
 
 ## 🎯 Overview
 
-This project is a complete point-to-point wireless microphone system built
-around a UHF RF front end. A condenser mic feeds the transmitter, which
-sends clean audio to a custom receiver featuring a live OLED frequency/
-channel display and a telescopic antenna for extended pickup.
+This project is a point-to-point wireless microphone system operating in the UHF band. A condenser mic feeds the portable transmitter, sending clean, uncompressed audio to a custom speaker receiver unit equipped with an active frequency display and telescopic antenna for extended range.
 
-| | |
-|---|---|
-| **Frequency** | 865.85 MHz |
-| **Range** | 100 – 250 m (open environment, no perceptible noise) |
-| **Display** | OLED — live frequency & channel |
-| **Firmware** | Embedded C |
-| **Built** | July 2026 |
+| Specification | Value |
+| --- | --- |
+| **Operating Frequency** | 865.85 MHz UHF |
+| **Tested Range** | 100 – 250 meters (open environment) |
+| **Audio Quality** | Low noise floor, no perceptible transmission dropouts |
+| **Display Interface** | OLED real-time frequency & channel display |
+| **Firmware Stack** | Embedded C |
+| **Build Date** | July 2026 |
 
 ---
 
 ## 📸 Gallery
 
-**Receiver internals** — UHF RF module, MCU, and antenna coil packed into the enclosure:
-<img width="260" height="541" alt="image" src="https://github.com/user-attachments/assets/9ca5c0e1-32ba-45b6-985d-4f0270fbfc5b" />
-
-
-**Transmitter front panel** — speaker, status LED, and volume/tuning control:
-<img width="443" height="628" alt="image" src="https://github.com/user-attachments/assets/d58c2bfb-48e7-4b8e-8bcc-6d76eaee381b" />
-
-<img width="265" height="440" alt="image" src="https://github.com/user-attachments/assets/05440f0e-970a-422e-903e-2cd14eedeeab" />
-
-**Receiver in hand** — OLED live readout showing `UHF · CH · 865.85`:
-
-![Uploading image.png…]()
-
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/user-attachments/assets/05440f0e-970a-422e-903e-2cd14eedeeab" width="100%" alt="Transmitter OLED Display"/><br/>
+      <b>Transmitter Unit</b><br/>OLED readout displaying live frequency & channel
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/user-attachments/assets/9ca5c0e1-32ba-45b6-985d-4f0270fbfc5b" width="100%" alt="Transmitter Internal Assembly"/><br/>
+      <b>Transmitter Internals</b><br/>RF module, MCU, power management & wiring
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/user-attachments/assets/d58c2bfb-48e7-4b8e-8bcc-6d76eaee381b" width="100%" alt="Receiver Unit"/><br/>
+      <b>Receiver Unit</b><br/>Speaker output, volume control & telescopic whip antenna
+    </td>
+  </tr>
+</table>
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-- 🔊 Clean UHF audio transmission at 865.85 MHz
-- 📟 Real-time OLED frequency / channel readout
-- 📡 Custom receiver with telescopic antenna
-- 🎙️ Condenser microphone front end
-- 📏 100–250 m range in open environments, no perceptible noise
-- 🧠 Embedded C firmware
+- **Low-Noise Audio Transmission:** Clean audio pickup over 100–250 metres in open-air conditions.
+- **Real-Time Display:** I2C OLED display providing real-time channel status (`UHF · CH · 865.85`).
+- **Custom Hardware Integration:** Integrated condenser microphone pre-amp, custom RF tuning, and built-in loudspeaker driver.
+- **Embedded C Firmware:** Lightweight control logic written for low power consumption and fast boot times.
 
 ---
 
 ## 🗂️ Repository Structure
 
-```
+```text
 .
 ├── docs/
-│   └── images/       # Project photos (see gallery above)
-├── schematic/         # Circuit schematics (transmitter + receiver)
-├── ltspice/           # LTspice simulation files
-├── waveforms/         # Captured waveforms / scope shots / test data
+│   └── images/       # High-res project photos and media
+├── schematic/        # Circuit schematics (Transmitter & Receiver)
+├── ltspice/          # LTspice circuit simulation models
+├── waveforms/        # Captured oscilloscope waveforms & test data
 ├── README.md
 ├── .gitignore
 └── LICENSE
-```
-
----
-
-## 🛠️ Tools & Components
-
-UHF Module · OLED Display · Condenser Microphone · 865.85 MHz RF front end · Embedded C
-
----
-
-## 📈 Results
-
-Achieved clean audio transmission with **no perceptible noise** over a
-**100–250 metre** range across open environments.
-
----
-
-## 📄 License
-
-Released under the [MIT License](./LICENSE).
